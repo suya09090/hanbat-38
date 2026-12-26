@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4EBD9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121917" media="(prefers-color-scheme: dark)">
+<meta name="description" content="대전 오정동 농수산물도매시장 건어물동 1층, 한밭건해산물 중도매인 38번. 국물·반찬용 멸치·건새우·다시마·건미역, 구이·안주용 건오징어·황태·쥐포, 식당 대량 납품과 명절 선물세트까지 전화로 안내해 드립니다.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="한밭건해산물 중도매인 38번">
+<meta property="og:title" content="한밭건해산물 중도매인 38번">
+<meta property="og:description" content="대전 오정동 농수산물도매시장 건어물동 1층 · 원산지 직송 · 식당 대량 납품 · 명절 선물세트 (월~토 04:30~18:00, 일요일 휴무)">
+<meta property="og:image" content="https://suya09090.github.io/hanbat-38/assets/hero.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="한밭건해산물 중도매인 38번 건어물 진열대">
+<meta property="og:url" content="https://suya09090.github.io/hanbat-38/">
+<meta name="twitter:card" content="summary_large_image">
+<title>한밭건해산물 중도매인 38번</title>
+<style>
+/* ------------------------------------------------------------------
+   한밭건해산물 중도매인 38번 — 홍보 페이지
+
+   이 페이지가 될 수 있었던 것 셋:
+   1) 한지에 먹으로 쓴 시장 간판과 인주 도장 (종이 · 먹 · 붉은 인주)
+   2) 말린 해산물 그대로의 질감 (짙은 바다 먹빛 · 호박빛 마른 멸치)
+   3) 새벽 시장 상인의 원목 진열대와 소쿠리 (나무결 · 바구니)
+
+   고른 것: 1) 한지 간판. 장사하는 어르신과 거래처가 종이 안내문을 읽듯
+   편하게 읽고, 붉은 인주 도장 하나로 "중도매인 38번"의 신뢰를 건다.
+   바탕은 한지 크림(#F4EBD9), 글은 소나무 먹빛(#1F2C27), 포인트는
+   인주(#A63B24)와 황토(#7D5210). 사진만 가장자리까지 펼치고, 그 위에
+   인주 도장을 찍은 뒤, 크림 카드가 사진 아래로 겹쳐 올라온다.
+------------------------------------------------------------------ */
+
+:root {
+  color-scheme: light dark;
+  --paper: #F4EBD9;
+  --card: #FCF8ED;
+  --fill: #EFE5CF;
+  --line: #DDCFB2;
+  --line-strong: #C6B48D;
+  --ink: #1F2C27;
+  --ink-2: #4A5851;
+  --seal-tx: #9B3520;
+  --seal-bg: #A63B24;
+  --on-accent: #FFF7E6;
+  --ochre-tx: #7A5010;
+  --pine: #1F3B33;
+  --on-pine: #F8F1DE;
+  --pine-line: #4F6E60;
+  --open-bg: #DCEBD6;   --open-tx: #1B5535;
+  --before-bg: #F5E2BB; --before-tx: #71450F;
+  --closed-bg: #F6DCD1; --closed-tx: #882D18;
+  --today-bg: #F3E7CB;
+  --note-bg: #F1E5CB;
+  --bar-bg: rgba(244, 235, 217, .94);
+  --bar-shadow: 0 -8px 24px rgb(60 44 20 / .12);
+  --card-shadow: 0 14px 34px rgb(60 44 20 / .16), 0 2px 6px rgb(60 44 20 / .07);
+  --soft-shadow: 0 1px 2px rgb(60 44 20 / .06);
+  --focus: #A63B24;
+
+  --badge-rep-bg: #A63B24;  --badge-rep-tx: #FFF7E6;
+  --badge-pop-bg: #F1DDB2;  --badge-pop-tx: #684208;
+  --badge-gift-bg: #1F3B33; --badge-gift-tx: #F8F1DE;
+  --badge-biz-bg: #2C4059;  --badge-biz-tx: #EEF3F8;
+  --badge-jesa-bg: #F4DFD4; --badge-jesa-tx: #842B17;
+
+  --font-display: "Hahmlet", "Pretendard", serif;
+  --font-sans: "Pretendard", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #121917;
+    --card: #1B2522;
+    --fill: #28362F;
+    --line: #33433D;
+    --line-strong: #4C6158;
+    --ink: #F2ECDC;
+    --ink-2: #BDC7BC;
+    --seal-tx: #F0967C;
+    --seal-bg: #B3472F;
+    --on-accent: #FFF7E6;
+    --ochre-tx: #E5BE7C;
+    --pine: #27463B;
+    --on-pine: #F8F1DE;
+    --pine-line: #5C7A6C;
+    --open-bg: #1D3A2B;   --open-tx: #A4E3B6;
+    --before-bg: #3B2F18; --before-tx: #F3CE86;
+    --closed-bg: #3D241C; --closed-tx: #F5A794;
+    --today-bg: #2A362F;
+    --note-bg: #26322C;
+    --bar-bg: rgba(18, 25, 23, .94);
+    --bar-shadow: 0 -8px 24px rgb(0 0 0 / .45);
+    --card-shadow: 0 14px 34px rgb(0 0 0 / .5), 0 2px 6px rgb(0 0 0 / .3);
+    --soft-shadow: 0 1px 2px rgb(0 0 0 / .3);
+    --focus: #F0967C;
+
+    --badge-rep-bg: #B3472F;  --badge-rep-tx: #FFF7E6;
+    --badge-pop-bg: #4A3A1C;  --badge-pop-tx: #F5D79A;
+    --badge-gift-bg: #35594C; --badge-gift-tx: #F8F1DE;
+    --badge-biz-bg: #33475F;  --badge-biz-tx: #E6EEF7;
+    --badge-jesa-bg: #4A2A21; --badge-jesa-tx: #F5B6A3;
+  }
+}
+
+/* ---------- base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; background: var(--paper); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+  padding-bottom: calc(104px + env(safe-area-inset-bottom));
+}
+h1, h2, h3, h4, p, dl, dd, dt, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+
+.page { max-width: 920px; margin: 0 auto; min-width: 0; }
+
+/* ---------- hero ---------- */
+.hero { position: relative; }
+.hero-media { position: relative; aspect-ratio: 16 / 11; overflow: hidden; background: #D8C6A4; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 55%; }
+.stamp {
+  position: absolute; top: 14px; right: 14px;
+  width: 96px; height: 96px; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  background: var(--seal-bg); color: var(--on-accent);
+  border: 2px solid rgba(255, 244, 220, .88);
+  box-shadow: inset 0 0 0 3px var(--seal-bg), inset 0 0 0 4.5px rgba(255, 244, 220, .62), 0 6px 16px rgb(50 16 8 / .3);
+  transform: rotate(7deg);
+  line-height: 1.15; text-align: center;
+  font-family: var(--font-sans);
+}
+.stamp span { font-size: 13px; font-weight: 800; letter-spacing: .01em; }
+.stamp strong { font-family: var(--font-display); font-size: 24px; font-weight: 800; letter-spacing: -.02em; line-height: 1.08; }
+
+.hero-card {
+  position: relative; z-index: 2;
+  margin: -58px 16px 0;
+  padding: 20px 18px 16px;
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, .55);
+  border-radius: 24px;
+  box-shadow: var(--card-shadow);
+}
+.status-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 5px 12px; border-radius: 999px;
+  font-size: 14px; font-weight: 800; line-height: 1.3; white-space: nowrap;
+  background: var(--open-bg); color: var(--open-tx);
+}
+.pill[data-state="before"] { background: var(--before-bg); color: var(--before-tx); }
+.pill[data-state="closed"] { background: var(--closed-bg); color: var(--closed-tx); }
+.pill .dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: 0 0 auto; }
+.pill[data-state="open"] .dot { animation: soft-pulse 2.4s ease-in-out infinite; }
+@keyframes soft-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .pill[data-state="open"] .dot { animation: none; } }
+.status-note { font-size: 15px; font-weight: 600; color: var(--ink-2); }
+
+.hero-brand { margin-top: 12px; font-size: 15px; font-weight: 800; color: var(--seal-tx); letter-spacing: .01em; }
+.hero-card h1 {
+  margin-top: 4px;
+  font-family: var(--font-display);
+  font-size: clamp(29px, 8.2vw, 44px);
+  font-weight: 800; line-height: 1.24; letter-spacing: -.025em;
+  color: var(--ink);
+}
+.hero-card h1 em { font-style: normal; color: var(--seal-tx); }
+.hero-lead { margin-top: 10px; font-size: 16.5px; line-height: 1.65; color: var(--ink-2); }
+
+.today-row {
+  margin-top: 14px; padding-top: 12px;
+  border-top: 1.5px dashed var(--line-strong);
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px;
+}
+.today-label { font-size: 14px; font-weight: 700; color: var(--ink-2); }
+.today-hours { font-size: 19px; font-weight: 800; color: var(--ink); letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.today-hours.is-closed { color: var(--seal-tx); }
+.today-day { margin-left: auto; font-size: 14px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
+
+/* ---------- sections ---------- */
+.sec { margin-top: 42px; padding: 0 18px; min-width: 0; }
+.sec-head { margin-bottom: 16px; }
+.eyebrow { font-size: 13px; font-weight: 800; letter-spacing: .12em; color: var(--seal-tx); }
+.sec h2 {
+  margin-top: 5px;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 6.6vw, 34px);
+  font-weight: 800; line-height: 1.28; letter-spacing: -.02em; color: var(--ink);
+}
+.sec-sub { margin-top: 6px; font-size: 16px; color: var(--ink-2); }
+
+/* ---------- quick ---------- */
+.quick-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.qbtn {
+  display: flex; align-items: center; gap: 12px;
+  min-height: 60px; padding: 10px 14px;
+  background: var(--card); color: var(--ink);
+  border: 1.5px solid var(--line); border-radius: 16px;
+  text-decoration: none; box-shadow: var(--soft-shadow);
+  transition: transform .12s ease, background-color .12s ease;
+}
+.qbtn:active { transform: scale(.985); background: var(--fill); }
+.qbtn-ic { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; color: var(--seal-tx); }
+.qbtn-ic svg.ic { width: 22px; height: 22px; }
+.qbtn-tx { display: flex; flex-direction: column; min-width: 0; flex: 1 1 auto; }
+.qbtn-tx strong { font-size: 16.5px; font-weight: 800; line-height: 1.3; letter-spacing: -.01em; }
+.qbtn-tx small { font-size: 14px; font-weight: 600; color: var(--ink-2); line-height: 1.4; }
+.qbtn-arrow { color: var(--ink-2); flex: 0 0 auto; display: inline-flex; }
+.qbtn-phone .qbtn-ic { color: var(--seal-tx); }
+.qbtn-phone .qbtn-tx strong { color: var(--seal-tx); font-size: 17px; font-variant-numeric: tabular-nums; letter-spacing: .01em; }
+
+/* ---------- products ---------- */
+.tabs {
+  display: flex; gap: 8px;
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+  margin: 0 -18px; padding: 2px 18px 10px;
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tabs a {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px;
+  min-height: 46px; padding: 0 15px;
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 999px;
+  color: var(--ink); font-size: 15.5px; font-weight: 800; text-decoration: none; white-space: nowrap;
+}
+.tabs a:active { background: var(--fill); }
+.tabs a span { font-size: 13px; font-weight: 800; color: var(--seal-tx); letter-spacing: .02em; }
+
+.cat { margin-top: 26px; scroll-margin-top: 14px; }
+.cat-head { display: flex; align-items: flex-start; gap: 12px; padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1.5px solid var(--line); }
+.cat-num { font-family: var(--font-display); font-size: 30px; font-weight: 800; line-height: 1; color: var(--seal-tx); }
+.cat-head h3 { font-family: var(--font-display); font-size: 23px; font-weight: 800; line-height: 1.25; letter-spacing: -.015em; color: var(--ink); }
+.cat-en { font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--ink-2); margin-top: 1px; }
+
+.prod-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.prod {
+  display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 13px; align-items: center;
+  padding: 11px;
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 18px;
+  box-shadow: var(--soft-shadow);
+}
+.prod-thumb { width: 100px; height: 100px; border-radius: 13px; overflow: hidden; background: var(--fill); }
+.prod-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.pos-scoop img { object-position: 80% 62%; }
+.pos-kelp img { object-position: 42% 50%; }
+.prod-body { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.prod-name { font-size: 17px; font-weight: 800; line-height: 1.32; letter-spacing: -.015em; color: var(--ink); }
+.prod-name small { font-size: 14px; font-weight: 600; color: var(--ink-2); letter-spacing: 0; }
+.prod-desc { font-size: 16px; line-height: 1.48; color: var(--ink-2); }
+.prod-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 4px; }
+.badge { display: inline-block; font-size: 13px; font-weight: 800; line-height: 1.35; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+.badge-rep { background: var(--badge-rep-bg); color: var(--badge-rep-tx); }
+.badge-pop { background: var(--badge-pop-bg); color: var(--badge-pop-tx); }
+.badge-gift { background: var(--badge-gift-bg); color: var(--badge-gift-tx); }
+.badge-biz { background: var(--badge-biz-bg); color: var(--badge-biz-tx); }
+.badge-jesa { background: var(--badge-jesa-bg); color: var(--badge-jesa-tx); }
+.price { font-size: 15px; font-weight: 800; color: var(--seal-tx); letter-spacing: -.01em; white-space: nowrap; }
+
+.price-note {
+  display: flex; align-items: flex-start; gap: 8px;
+  margin-top: 20px; padding: 14px 16px;
+  background: var(--note-bg); border-radius: 14px;
+  font-size: 16px; line-height: 1.6; color: var(--ink);
+}
+.price-note svg.ic { width: 19px; height: 19px; margin-top: 3px; color: var(--seal-tx); }
+
+/* ---------- story ---------- */
+.story-card {
+  position: relative; overflow: hidden;
+  background: var(--pine); color: var(--on-pine);
+  border-radius: 24px; padding: 26px 22px 24px;
+}
+.story-card h2 {
+  font-family: var(--font-display);
+  font-size: clamp(23px, 6.2vw, 33px);
+  font-weight: 800; line-height: 1.42; letter-spacing: -.02em; color: #FBF4E2;
+}
+.story-card p { margin-top: 14px; font-size: 16.5px; line-height: 1.75; color: #E4DDC8; }
+.story-card p strong { color: #FFF5DA; font-weight: 800; }
+.story-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.story-tags li {
+  font-size: 14.5px; font-weight: 800; padding: 8px 14px; border-radius: 999px;
+  color: #F6E3B6; border: 1.5px solid #8E7B4E; background: rgba(255, 255, 255, .05);
+}
+
+/* ---------- visit ---------- */
+.visit-card {
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 22px;
+  padding: 18px 16px 20px; box-shadow: var(--soft-shadow);
+}
+.info { display: flex; flex-direction: column; gap: 12px; }
+.info-row { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 10px; align-items: start; }
+.info-row dt { font-size: 14px; font-weight: 800; color: var(--seal-tx); padding-top: 3px; }
+.info-row dd { font-size: 16.5px; line-height: 1.55; color: var(--ink); }
+.muted { font-size: 15.5px; color: var(--ink-2); }
+.tel-row { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; }
+.tel {
+  display: inline-flex; align-items: center; min-height: 44px;
+  font-size: 19px; font-weight: 800; letter-spacing: .01em; color: var(--ink);
+  text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.tel-kind { font-size: 13px; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--fill); color: var(--ink-2); }
+
+.visit-hint { margin-top: 14px; font-size: 16px; color: var(--ink-2); }
+.map-btns { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 10px; }
+.map-btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 50px; padding: 8px 12px;
+  background: var(--card); color: var(--ink);
+  border: 1.5px solid var(--line-strong); border-radius: 14px;
+  font-size: 16px; font-weight: 800; text-decoration: none;
+}
+.map-btn:active { background: var(--fill); }
+.map-btn svg.ic { width: 19px; height: 19px; color: var(--seal-tx); }
+
+.hours-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 24px; padding-top: 18px; border-top: 1.5px solid var(--line); }
+.hours-head h3 { font-family: var(--font-display); font-size: 21px; font-weight: 800; color: var(--ink); letter-spacing: -.015em; }
+.hours-list { margin-top: 10px; display: flex; flex-direction: column; gap: 2px; }
+.hours-list li {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  min-height: 44px; padding: 6px 12px; border-radius: 12px;
+  font-size: 16.5px;
+}
+.h-day { font-weight: 700; color: var(--ink); }
+.h-right { display: inline-flex; align-items: center; gap: 8px; }
+.h-time { font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.h-time.closed { color: var(--seal-tx); font-weight: 800; }
+.hours-list li.is-today { background: var(--today-bg); }
+.hours-list li.is-today .h-day { font-weight: 800; }
+.hours-list li.is-today .h-time { color: var(--ink); font-weight: 800; }
+.hours-list li.is-today .h-time.closed { color: var(--seal-tx); }
+.today-chip { font-size: 13px; font-weight: 800; line-height: 1.3; padding: 3px 9px; border-radius: 999px; background: var(--seal-bg); color: var(--on-accent); white-space: nowrap; }
+
+/* ---------- footer ---------- */
+.site-foot { margin-top: 36px; padding: 22px 18px 0; text-align: center; color: var(--ink-2); font-size: 14px; line-height: 1.7; }
+.foot-brand { font-family: var(--font-display); font-size: 19px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
+.foot-tel { display: flex; justify-content: center; flex-wrap: wrap; align-items: center; gap: 0 6px; margin-top: 2px; }
+.foot-tel a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; font-size: 16px; font-weight: 800; color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; font-variant-numeric: tabular-nums; }
+.foot-note { margin: 12px auto 0; max-width: 560px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.65; color: var(--ink-2); }
+
+/* ---------- fixed bottom bar ---------- */
+.bottom-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+  background: var(--bar-bg);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-top: 1px solid var(--line);
+  box-shadow: var(--bar-shadow);
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+}
+.bottom-inner { max-width: 620px; margin: 0 auto; display: grid; grid-template-columns: 1.25fr 1fr; gap: 8px; }
+.bar-btn {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 54px; padding: 6px 8px; border-radius: 16px;
+  text-decoration: none; text-align: left;
+}
+.bar-btn svg.ic { width: 22px; height: 22px; }
+.bar-btn span { display: flex; flex-direction: column; min-width: 0; }
+.bar-btn small { font-size: 13px; font-weight: 700; line-height: 1.25; opacity: .95; }
+.bar-btn strong { font-size: clamp(16px, 4.4vw, 18px); font-weight: 800; line-height: 1.25; letter-spacing: -.01em; white-space: nowrap; }
+.bar-call { background: var(--seal-bg); color: var(--on-accent); }
+.bar-map { background: var(--pine); color: var(--on-pine); }
+.bar-btn:active { transform: scale(.98); }
+
+/* ---------- wide (tablet / PC / view-only link) ---------- */
+@media (min-width: 760px) {
+  body { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
+  .hero { padding: 0 20px; }
+  .hero-media { margin-top: 20px; border-radius: 28px; aspect-ratio: 16 / 7.4; max-height: 440px; }
+  .stamp { top: 20px; right: 20px; width: 108px; height: 108px; }
+  .stamp span { font-size: 14px; }
+  .stamp strong { font-size: 27px; }
+  .hero-card { margin: -74px auto 0; max-width: 760px; padding: 28px 34px 22px; border-radius: 26px; }
+  .hero-lead { font-size: 18px; max-width: 620px; }
+  .sec { margin-top: 56px; padding: 0 20px; }
+  .quick-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+  .qbtn { grid-column: span 2; min-height: 68px; padding: 12px 16px; }
+  .qbtn-phone { grid-column: span 3; }
+  .tabs { margin: 0; padding: 2px 0 10px; overflow-x: visible; flex-wrap: wrap; }
+  .prod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .prod { grid-template-columns: 118px minmax(0, 1fr); padding: 13px; gap: 15px; }
+  .prod-thumb { width: 118px; height: 118px; }
+  .story-card { padding: 38px 42px 36px; }
+  .visit-card { padding: 26px 28px 26px; }
+  .info { gap: 14px; }
+  .map-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .hours-list { max-width: 520px; }
+  .site-foot { padding-top: 26px; }
+}
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 21.2c-1.6-1.5-6.6-5.9-6.6-10.6a6.6 6.6 0 1 1 13.2 0c0 4.7-5 9.1-6.6 10.6Z"/><circle cx="12" cy="10.4" r="2.4"/></symbol>
+  <symbol id="ic-route" viewBox="0 0 24 24"><path d="M12 3.2 4.8 20l7.2-3.9 7.2 3.9L12 3.2Z"/></symbol>
+  <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M6.2 3.6h2.6l1.4 3.7-1.8 1.4a12.4 12.4 0 0 0 5.9 5.9l1.4-1.8 3.7 1.4v2.6a1.6 1.6 0 0 1-1.7 1.6C10.1 18.6 4.4 12.9 4.6 5.3a1.6 1.6 0 0 1 1.6-1.7Z"/></symbol>
+  <symbol id="ic-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="ic-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.6h.01"/></symbol>
+</svg>
+
+<div class="page">
+
+  <!-- ========== HERO ========== -->
+  <header class="hero">
+    <div class="hero-media">
+      <img src="assets/hero.jpg" alt="따뜻한 아침 햇살 아래 나무 진열대와 바구니에 정갈하게 놓인 멸치·건새우·건오징어·다시마·황태" width="1280" height="720" fetchpriority="high" decoding="async">
+      <div class="stamp" role="img" aria-label="중도매인 38번 건어물 전문">
+        <span>중도매인</span>
+        <strong>38번</strong>
+        <span>건어물 전문</span>
+      </div>
+    </div>
+
+    <section class="hero-card" aria-labelledby="hero-title">
+      <div class="status-row">
+        <span class="pill" id="statusPill" data-state="open" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span class="pill-text">영업시간 확인 중</span></span>
+        <span class="status-note" id="statusNote"></span>
+      </div>
+      <p class="hero-brand">한밭건해산물 · 중도매인 38번</p>
+      <h1 id="hero-title">매일 새벽 고른<br><em>정직한 건어물</em></h1>
+      <p class="hero-lead">대전 오정동 농수산물도매시장 건어물동 1층. 가정용 소포장부터 식당·업소 대량 납품, 명절 선물세트까지 — 전화 한 통으로 안내해 드립니다.</p>
+      <div class="today-row">
+        <span class="today-label">오늘 영업시간</span>
+        <strong class="today-hours" id="todayHours">04:30 – 18:00</strong>
+        <span class="today-day" id="todayDay">월~토 영업</span>
+      </div>
+    </section>
+  </header>
+
+  <!-- ========== QUICK ========== -->
+  <section class="sec quick" aria-labelledby="quick-title">
+    <div class="sec-head">
+      <p class="eyebrow">QUICK · 바로가기</p>
+      <h2 id="quick-title">길찾기 · 전화 문의</h2>
+      <p class="sec-sub">한 번 눌러 바로 이동하세요</p>
+    </div>
+    <div class="quick-grid">
+      <a class="qbtn" href="https://map.naver.com/p/directions/-/127.4058638,36.3574769,%EC%98%A4%EC%A0%95%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5,,/-/car" target="_blank" rel="noopener noreferrer">
+        <span class="qbtn-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-route"></use></svg></span>
+        <span class="qbtn-tx"><strong>네이버지도</strong><small>오정동 시장으로 바로 길찾기</small></span>
+        <span class="qbtn-arrow" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-chev"></use></svg></span>
+      </a>
+      <a class="qbtn" href="https://map.kakao.com/link/to/%EC%98%A4%EC%A0%95%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5,36.357476851690535,127.40586377560501" target="_blank" rel="noopener noreferrer">
+        <span class="qbtn-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-route"></use></svg></span>
+        <span class="qbtn-tx"><strong>카카오맵</strong><small>오정동 시장으로 바로 길찾기</small></span>
+        <span class="qbtn-arrow" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-chev"></use></svg></span>
+      </a>
+      <a class="qbtn" href="https://www.google.com/maps/dir/?api=1&destination=%EC%98%A4%EC%A0%95%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5%20%EB%8C%80%EC%A0%84&destination_place_id=ChIJTUwh2LZJZTURRxVJpj9mGUQ" target="_blank" rel="noopener noreferrer">
+        <span class="qbtn-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-route"></use></svg></span>
+        <span class="qbtn-tx"><strong>구글 지도</strong><small>오정동 시장으로 바로 길찾기</small></span>
+        <span class="qbtn-arrow" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-chev"></use></svg></span>
+      </a>
+      <a class="qbtn qbtn-phone" href="tel:01020006117">
+        <span class="qbtn-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-phone"></use></svg></span>
+        <span class="qbtn-tx"><strong>010-2000-6117</strong><small>휴대폰 문의 · 시세 안내</small></span>
+        <span class="qbtn-arrow" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-chev"></use></svg></span>
+      </a>
+      <a class="qbtn qbtn-phone" href="tel:0426239234">
+        <span class="qbtn-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-phone"></use></svg></span>
+        <span class="qbtn-tx"><strong>042-623-9234</strong><small>매장 전화</small></span>
+        <span class="qbtn-arrow" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-chev"></use></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section class="sec products" aria-labelledby="prod-title">
+    <div class="sec-head">
+      <p class="eyebrow">PRODUCTS · 주요 취급 품목</p>
+      <h2 id="prod-title">오늘의 건어물</h2>
+      <p class="sec-sub">국물·반찬부터 구이·안주, 대량 납품과 선물세트까지</p>
+    </div>
+
+    <nav class="tabs" aria-label="품목 분류 바로가기">
+      <a href="#cat-01"><span>01</span> 국물·반찬용</a>
+      <a href="#cat-02"><span>02</span> 구이·안주·특선</a>
+      <a href="#cat-03"><span>03</span> 대량납품·선물세트</a>
+    </nav>
+
+    <!-- 01 -->
+    <section class="cat" id="cat-01" aria-labelledby="cat-01-title">
+      <div class="cat-head">
+        <span class="cat-num" aria-hidden="true">01</span>
+        <div>
+          <h3 id="cat-01-title">국물·반찬용</h3>
+          <p class="cat-en">SOUP &amp; SIDE</p>
+        </div>
+      </div>
+      <div class="prod-grid">
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/anchovy.jpg" alt="바구니에 가득 담긴 국물용 멸치" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">국물용 멸치 <small>대멸 · 중멸</small></h4>
+            <p class="prod-desc">깊고 뽀얗게 우러나는 국물의 기본</p>
+            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb pos-scoop"><img src="assets/anchovy-scoop.jpg" alt="나무 삽에 담긴 볶음용 잔멸치" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">볶음용 잔멸치 <small>세멸 · 지리</small></h4>
+            <p class="prod-desc">바삭하게 볶아 먹는 고소한 잔멸치</p>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/shrimp.jpg" alt="그릇에 담긴 붉은 건새우" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">건새우 <small>보리새우 · 홍새우</small></h4>
+            <p class="prod-desc">국물·볶음·조림 어디에나 잘 어울려요</p>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb pos-kelp"><img src="assets/kelp-dasima.jpg" alt="겹겹이 쌓인 국내산 마른 다시마" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">국내산 다시마</h4>
+            <p class="prod-desc">깊은 감칠맛을 내는 국내산 다시마</p>
+            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/kelp-miyeok.jpg" alt="한 묶음으로 말린 건미역" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">산모·가정용 건미역</h4>
+            <p class="prod-desc">미역국 끓일 때마다 간편한 건미역</p>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="cat" id="cat-02" aria-labelledby="cat-02-title">
+      <div class="cat-head">
+        <span class="cat-num" aria-hidden="true">02</span>
+        <div>
+          <h3 id="cat-02-title">구이·안주·특선</h3>
+          <p class="cat-en">GRILL &amp; SNACK</p>
+        </div>
+      </div>
+      <div class="prod-grid">
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/squid.jpg" alt="도마 위에 놓인 마른 오징어와 오징어채" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">국내산 건오징어</h4>
+            <p class="prod-desc">쫄깃한 식감, 구이·안주로 제격</p>
+            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/hwangtae.jpg" alt="접시에 담긴 황태포와 황태채" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">황태포·황태채</h4>
+            <p class="prod-desc">북어국·황태구이·안주까지 두루</p>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/jwipo.jpg" alt="노릇하게 구워진 쥐포" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">쥐포·먹태</h4>
+            <p class="prod-desc">불에 살짝 구워 먹는 국민 안주</p>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/bangeopo.jpg" alt="접시에 놓인 뱅어포와 조미김" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">뱅어포·조미김</h4>
+            <p class="prod-desc">아이 간식·도시락 반찬으로 좋아요</p>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="cat" id="cat-03" aria-labelledby="cat-03-title">
+      <div class="cat-head">
+        <span class="cat-num" aria-hidden="true">03</span>
+        <div>
+          <h3 id="cat-03-title">대량납품·선물세트</h3>
+          <p class="cat-en">WHOLESALE &amp; GIFT</p>
+        </div>
+      </div>
+      <div class="prod-grid">
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/bulk.jpg" alt="시장 진열대에 놓인 건어물 바구니와 상자" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">식당·업소용 대량 납품</h4>
+            <p class="prod-desc">식당·국밥집·반찬가게에 박스 단위로</p>
+            <div class="prod-foot"><span class="badge badge-biz">업소용</span><span class="price">맞춤 구성 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/gift.jpg" alt="보자기와 종이 상자에 담긴 건어물 선물세트" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">명절·감사 건어물 선물세트</h4>
+            <p class="prod-desc">보자기·상자에 정갈하게 담아 드려요</p>
+            <div class="prod-foot"><span class="badge badge-gift">선물용</span><span class="price">맞춤 구성 · 전화문의</span></div>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="prod-thumb"><img src="assets/gift-box.jpg" alt="칸칸이 정갈하게 담긴 건어물 상자" width="560" height="420" loading="lazy" decoding="async"></div>
+          <div class="prod-body">
+            <h4 class="prod-name">제수용 건어물 세트</h4>
+            <p class="prod-desc">제수 준비 한 번에, 필요한 품목만 골라서</p>
+            <div class="prod-foot"><span class="badge badge-jesa">제수용</span><span class="price">맞춤 구성 · 전화문의</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <p class="price-note">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-info"></use></svg>
+      <span>건어물 가격은 산지 시세와 수량(소포장·박스·업소용)에 따라 달라집니다. 전화 주시면 당일 시세로 안내해 드립니다.</span>
+    </p>
+  </section>
+
+  <!-- ========== STORY ========== -->
+  <section class="sec story" aria-labelledby="story-title">
+    <div class="sec-head">
+      <p class="eyebrow">STORY · 가게 이야기</p>
+    </div>
+    <div class="story-card">
+      <h2 id="story-title">“오정동 시장에서 매일 새벽,<br>정직한 건어물만 고릅니다.”</h2>
+      <p>대전 오정동 농수산물도매시장 건어물동 1층, <strong>한밭건해산물(주) 중도매인 38번</strong>입니다. 가정용 소포장부터 식당·업소 대량 납품, 명절 선물세트까지 — 필요한 만큼, 쓰시는 만큼 정직하게 안내해 드립니다.</p>
+      <ul class="story-tags">
+        <li>원산지 직송</li>
+        <li>식당 대량 납품</li>
+        <li>명절 선물세트</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========== VISIT ========== -->
+  <section class="sec visit" aria-labelledby="visit-title">
+    <div class="sec-head">
+      <p class="eyebrow">VISIT · 오시는 길</p>
+      <h2 id="visit-title">한밭건해산물 중도매인 38번</h2>
+      <p class="sec-sub">오정동 농수산물도매시장 건어물동 1층</p>
+    </div>
+
+    <div class="visit-card">
+      <dl class="info">
+        <div class="info-row">
+          <dt>주소</dt>
+          <dd>대전광역시 대덕구 한밭대로 987<br><span class="muted">오정동 농수산물도매시장, 건어물동 1층</span></dd>
+        </div>
+        <div class="info-row">
+          <dt>주차</dt>
+          <dd>시장 내 주차장 이용 가능 <span class="muted">(건어물동 인근)</span></dd>
+        </div>
+        <div class="info-row">
+          <dt>전화</dt>
+          <dd>
+            <div class="tel-row"><a class="tel" href="tel:01020006117">010-2000-6117</a><span class="tel-kind">휴대폰</span></div>
+            <div class="tel-row"><a class="tel" href="tel:0426239234">042-623-9234</a><span class="tel-kind">매장</span></div>
+          </dd>
+        </div>
+      </dl>
+
+      <p class="visit-hint">아래 지도 버튼으로 바로 길찾기 할 수 있어요.</p>
+      <div class="map-btns">
+        <a class="map-btn" href="https://map.kakao.com/link/to/%EC%98%A4%EC%A0%95%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5,36.357476851690535,127.40586377560501" target="_blank" rel="noopener noreferrer">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-pin"></use></svg>카카오맵 길찾기
+        </a>
+        <a class="map-btn" href="https://map.naver.com/p/directions/-/127.4058638,36.3574769,%EC%98%A4%EC%A0%95%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5,,/-/car" target="_blank" rel="noopener noreferrer">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-pin"></use></svg>네이버지도 길찾기
+        </a>
+        <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&destination=%EC%98%A4%EC%A0%95%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5%20%EB%8C%80%EC%A0%84&destination_place_id=ChIJTUwh2LZJZTURRxVJpj9mGUQ" target="_blank" rel="noopener noreferrer">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-pin"></use></svg>구글 지도 길찾기
+        </a>
+      </div>
+
+      <div class="hours-head">
+        <h3>영업시간</h3>
+        <span class="pill" id="statusPill2" data-state="open"><span class="dot" aria-hidden="true"></span><span class="pill-text">영업시간 확인 중</span></span>
+      </div>
+      <ul class="hours-list">
+        <li data-day="1"><span class="h-day">월요일</span><span class="h-right"><span class="h-time">04:30 – 18:00</span><span class="today-chip" hidden>오늘</span></span></li>
+        <li data-day="2"><span class="h-day">화요일</span><span class="h-right"><span class="h-time">04:30 – 18:00</span><span class="today-chip" hidden>오늘</span></span></li>
+        <li data-day="3"><span class="h-day">수요일</span><span class="h-right"><span class="h-time">04:30 – 18:00</span><span class="today-chip" hidden>오늘</span></span></li>
+        <li data-day="4"><span class="h-day">목요일</span><span class="h-right"><span class="h-time">04:30 – 18:00</span><span class="today-chip" hidden>오늘</span></span></li>
+        <li data-day="5"><span class="h-day">금요일</span><span class="h-right"><span class="h-time">04:30 – 18:00</span><span class="today-chip" hidden>오늘</span></span></li>
+        <li data-day="6"><span class="h-day">토요일</span><span class="h-right"><span class="h-time">04:30 – 18:00</span><span class="today-chip" hidden>오늘</span></span></li>
+        <li data-day="0"><span class="h-day">일요일</span><span class="h-right"><span class="h-time closed">정기휴무</span><span class="today-chip" hidden>오늘</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-foot">
+    <p class="foot-brand">한밭건해산물 · 중도매인 38번</p>
+    <p>대전광역시 대덕구 한밭대로 987<br>(오정동 농수산물도매시장, 건어물동 1층)</p>
+    <p>영업시간 월~토 04:30 – 18:00 · 일요일 정기휴무</p>
+    <p class="foot-tel"><a href="tel:01020006117">010-2000-6117</a><span aria-hidden="true">·</span><a href="tel:0426239234">042-623-9234</a></p>
+    <p class="foot-note">현재 사용된 사진은 임시 대표 이미지이며, 실제 매장·상품 사진으로 언제든 교체할 수 있습니다.</p>
+  </footer>
+
+</div>
+
+<!-- ========== FIXED BOTTOM BAR ========== -->
+<nav class="bottom-bar" aria-label="전화 문의와 길찾기">
+  <div class="bottom-inner">
+    <a class="bar-btn bar-call" href="tel:01020006117">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-phone"></use></svg>
+      <span><small>전화 문의</small><strong>010-2000-6117</strong></span>
+    </a>
+    <a class="bar-btn bar-map" href="https://map.kakao.com/link/to/%EC%98%A4%EC%A0%95%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5,36.357476851690535,127.40586377560501" target="_blank" rel="noopener noreferrer">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-pin"></use></svg>
+      <span><small>카카오맵</small><strong>길찾기</strong></span>
+    </a>
+  </div>
+</nav>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 영업시간: 월~토 04:30 ~ 18:00 (Asia/Seoul), 매주 일요일 정기휴무 */
+  var OPEN_MIN = 4 * 60 + 30;
+  var CLOSE_MIN = 18 * 60;
+  var DAY_KO = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
+  var DAY_EN = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+
+  function seoulNow() {
+    try {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Asia/Seoul',
+        weekday: 'short',
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23'
+      }).formatToParts(new Date());
+      var map = {};
+      for (var i = 0; i < parts.length; i++) map[parts[i].type] = parts[i].value;
+      var wdKey = String(map.weekday || '').slice(0, 3);
+      var h = parseInt(map.hour, 10) % 24;
+      var m = parseInt(map.minute, 10);
+      if (!(wdKey in DAY_EN) || isNaN(h) || isNaN(m)) throw new Error('unexpected time parts');
+      return { wd: DAY_EN[wdKey], minutes: h * 60 + m };
+    } catch (e) {
+      var d = new Date();
+      return { wd: d.getDay(), minutes: d.getHours() * 60 + d.getMinutes() };
+    }
+  }
+
+  function statusFor(s) {
+    var wd = s.wd;
+    var mins = s.minutes;
+    if (wd === 0) {
+      return {
+        state: 'closed',
+        label: '정기휴무',
+        note: '매주 일요일은 쉽니다 · 내일(월) 04:30에 문을 엽니다',
+        today: '정기휴무',
+        isClosed: true
+      };
+    }
+    if (mins < OPEN_MIN) {
+      return { state: 'before', label: '영업 전', note: '오늘 04:30에 문을 엽니다', today: '04:30 – 18:00' };
+    }
+    if (mins < CLOSE_MIN) {
+      return { state: 'open', label: '영업 중', note: '오늘 18:00에 문을 닫습니다', today: '04:30 – 18:00' };
+    }
+    return {
+      state: 'before',
+      label: '영업 전',
+      note: wd === 6 ? '오늘 영업이 끝났어요 · 월요일 04:30에 문을 엽니다' : '오늘 영업이 끝났어요 · 내일 04:30에 문을 엽니다',
+      today: '04:30 – 18:00'
+    };
+  }
+
+  function setText(el, text) {
+    if (el && el.textContent !== text) el.textContent = text;
+  }
+
+  function apply(s) {
+    var st = statusFor(s);
+
+    var pills = document.querySelectorAll('.pill');
+    for (var p = 0; p < pills.length; p++) {
+      pills[p].setAttribute('data-state', st.state);
+      setText(pills[p].querySelector('.pill-text'), st.label);
+    }
+    setText(document.getElementById('statusNote'), st.note);
+
+    var th = document.getElementById('todayHours');
+    if (th) {
+      setText(th, st.today);
+      if (th.classList) th.classList.toggle('is-closed', !!st.isClosed);
+    }
+    setText(document.getElementById('todayDay'), DAY_KO[s.wd] + ' · 오늘');
+
+    var rows = document.querySelectorAll('.hours-list li');
+    for (var i = 0; i < rows.length; i++) {
+      var on = Number(rows[i].getAttribute('data-day')) === s.wd;
+      if (rows[i].classList) rows[i].classList.toggle('is-today', on);
+      var chip = rows[i].querySelector('.today-chip');
+      if (chip) chip.hidden = !on;
+      if (on) rows[i].setAttribute('aria-current', 'date');
+      else rows[i].removeAttribute('aria-current');
+    }
+    document.documentElement.setAttribute('data-status', st.state);
+  }
+
+  function render() {
+    apply(seoulNow());
+  }
+
+  render();
+  setInterval(render, 30000);
+})();
+</script>
+</body>
+</html>
