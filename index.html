@@ -353,6 +353,151 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
 .hours-list li.is-today .h-time.closed { color: var(--seal-tx); }
 .today-chip { font-size: 13px; font-weight: 800; line-height: 1.3; padding: 3px 9px; border-radius: 999px; background: var(--seal-bg); color: var(--on-accent); white-space: nowrap; }
 
+/* ---------- inquiry (Q/A · 주문 문의) ---------- */
+.sec.inquiry { scroll-margin-top: 14px; }
+.qbtn-inquiry { background: var(--pine); color: var(--on-pine); border-color: var(--pine-line); }
+.qbtn-inquiry .qbtn-ic { color: #F6E3B6; }
+.qbtn-inquiry .qbtn-tx small { color: #D9E2D5; }
+.qbtn-inquiry .qbtn-arrow { color: #F6E3B6; }
+.qbtn-inquiry:active { background: #162D26; }
+
+.prod-ask {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 40px; margin-left: auto; padding: 0 12px;
+  background: var(--fill); color: var(--ink);
+  border: 1.5px solid var(--line-strong); border-radius: 999px;
+  font: inherit; font-size: 14px; font-weight: 800; line-height: 1.2; white-space: nowrap; cursor: pointer;
+}
+.prod-ask:active { background: var(--note-bg); }
+
+.inq-card {
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 22px;
+  padding: 14px 14px 18px; box-shadow: var(--soft-shadow);
+}
+.inq-mode {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+  padding: 4px; background: var(--fill); border-radius: 16px;
+}
+.inq-mode-btn {
+  min-height: 50px; padding: 8px 4px; border: 0; border-radius: 12px;
+  background: transparent; color: var(--ink-2);
+  font: inherit; font-size: 16px; font-weight: 800; letter-spacing: -.01em; line-height: 1.3;
+  cursor: pointer;
+}
+.inq-mode-btn[aria-selected="true"] {
+  background: var(--card); color: var(--seal-tx);
+  box-shadow: 0 0 0 1.5px var(--line), var(--soft-shadow);
+}
+.inq-banner {
+  margin-top: 14px; padding: 12px 14px; border-radius: 14px;
+  background: var(--note-bg); color: var(--ink);
+  font-size: 15px; font-weight: 700; line-height: 1.55;
+}
+.inq-banner a { color: var(--seal-tx); font-weight: 800; }
+
+.inq-form { position: relative; margin-top: 16px; display: flex; flex-direction: column; gap: 14px; }
+.fld-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.fld { display: flex; flex-direction: column; gap: 6px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.fld-label { display: block; font-size: 15.5px; font-weight: 800; line-height: 1.4; color: var(--ink); }
+.fld-label em { font-style: normal; color: var(--seal-tx); }
+.fld-opt { font-size: 13.5px; font-weight: 700; color: var(--ink-2); }
+.fld.is-emph .fld-label { color: var(--seal-tx); }
+.fld.is-emph input { border-color: var(--ochre-tx); }
+.fld input[type="text"], .fld input[type="tel"], .fld textarea {
+  display: block; width: 100%; min-height: 52px; padding: 12px 14px;
+  background: var(--paper); color: var(--ink);
+  border: 1.5px solid var(--line-strong); border-radius: 13px;
+  font: inherit; font-size: 17px; line-height: 1.5;
+  -webkit-appearance: none; appearance: none;
+}
+.fld textarea { min-height: 132px; resize: vertical; }
+.fld input::placeholder, .fld textarea::placeholder { color: var(--ink-2); opacity: .7; }
+.fld input:focus-visible, .fld textarea:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.fld input[aria-invalid="true"], .fld textarea[aria-invalid="true"] {
+  border-color: var(--seal-bg); box-shadow: 0 0 0 1px var(--seal-bg);
+}
+.fld-help { font-size: 14.5px; font-weight: 600; line-height: 1.5; color: var(--ink-2); }
+.fld-count { align-self: flex-end; font-size: 13px; font-weight: 700; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+.vis-opts { display: flex; flex-direction: column; gap: 8px; }
+.vis-opt {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 12px 13px; background: var(--paper);
+  border: 1.5px solid var(--line-strong); border-radius: 14px; cursor: pointer;
+}
+.vis-opt input { width: 22px; height: 22px; margin: 2px 0 0; flex: 0 0 auto; accent-color: var(--seal-bg); }
+.vis-tx { display: block; min-width: 0; }
+.vis-tx strong { display: block; font-size: 16px; font-weight: 800; line-height: 1.35; color: var(--ink); }
+.vis-tx small { display: block; margin-top: 2px; font-size: 14px; font-weight: 600; line-height: 1.5; color: var(--ink-2); }
+.vis-opt.is-on { border-color: var(--seal-bg); background: var(--note-bg); box-shadow: 0 0 0 1px var(--seal-bg); }
+
+.consent {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 12px 13px; background: var(--note-bg); border-radius: 14px; cursor: pointer;
+}
+.consent input { width: 22px; height: 22px; margin: 2px 0 0; flex: 0 0 auto; accent-color: var(--seal-bg); }
+.consent strong { display: block; font-size: 15.5px; font-weight: 800; line-height: 1.4; color: var(--ink); }
+.consent em { font-style: normal; color: var(--seal-tx); }
+.consent small { display: block; margin-top: 3px; font-size: 13.5px; font-weight: 600; line-height: 1.55; color: var(--ink-2); }
+.consent input[aria-invalid="true"] { outline: 2px solid var(--seal-bg); outline-offset: 2px; }
+
+.hp-field { position: absolute !important; left: -9999px !important; top: auto !important; width: 1px !important; height: 1px !important; overflow: hidden !important; opacity: 0 !important; pointer-events: none !important; }
+
+.inq-submit {
+  width: 100%; min-height: 58px; padding: 12px 16px; border: 0; border-radius: 16px;
+  background: var(--seal-bg); color: var(--on-accent);
+  font: inherit; font-size: 18px; font-weight: 800; letter-spacing: -.01em; cursor: pointer;
+  box-shadow: 0 6px 16px rgb(60 44 20 / .18);
+}
+.inq-submit:active { transform: scale(.99); }
+.inq-submit[disabled] { opacity: .65; cursor: progress; }
+.inq-note { min-height: 1.5em; font-size: 15.5px; font-weight: 700; line-height: 1.55; color: var(--ink-2); }
+.inq-note.is-ok { color: var(--open-tx); }
+.inq-note.is-err { color: var(--seal-tx); }
+
+.inq-board { margin-top: 26px; }
+.board-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.board-head h3 { font-family: var(--font-display); font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.015em; color: var(--ink); }
+.board-tabs { display: flex; gap: 6px; margin-left: auto; }
+.board-tab {
+  min-height: 40px; padding: 0 13px; border: 1.5px solid var(--line-strong); border-radius: 999px;
+  background: var(--card); color: var(--ink-2);
+  font: inherit; font-size: 14.5px; font-weight: 800; cursor: pointer; white-space: nowrap;
+}
+.board-tab[aria-pressed="true"] { background: var(--pine); color: var(--on-pine); border-color: var(--pine-line); }
+
+.board-empty, .board-msg {
+  margin-top: 12px; padding: 18px 14px; border-radius: 16px;
+  background: var(--note-bg); color: var(--ink-2);
+  font-size: 15.5px; font-weight: 600; line-height: 1.6; text-align: center;
+}
+.board-msg.is-err { color: var(--seal-tx); font-weight: 700; }
+.board-retry {
+  margin-top: 10px; min-height: 44px; padding: 0 16px;
+  border: 1.5px solid var(--line-strong); border-radius: 999px;
+  background: var(--card); color: var(--ink); font: inherit; font-size: 15px; font-weight: 800; cursor: pointer;
+}
+.board-list { margin-top: 12px; display: flex; flex-direction: column; gap: 10px; }
+.post {
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 18px;
+  padding: 13px 14px 14px; box-shadow: var(--soft-shadow); min-width: 0;
+}
+.post-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.post-kind, .post-chip { display: inline-block; font-size: 13px; font-weight: 800; line-height: 1.35; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+.post-kind-qa { background: var(--badge-gift-bg); color: var(--badge-gift-tx); }
+.post-kind-order { background: var(--badge-pop-bg); color: var(--badge-pop-tx); }
+.post-chip-lock { background: var(--closed-bg); color: var(--closed-tx); }
+.post-chip-done { background: var(--open-bg); color: var(--open-tx); }
+.post-chip-wait { background: var(--before-bg); color: var(--before-tx); }
+.post-name { font-size: 14.5px; font-weight: 800; color: var(--ink); }
+.post-date { margin-left: auto; font-size: 13.5px; font-weight: 600; color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.post-item { margin-top: 9px; font-size: 14.5px; font-weight: 800; line-height: 1.45; color: var(--ochre-tx); }
+.post-msg { margin-top: 6px; font-size: 16.5px; line-height: 1.62; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; }
+.post.post-private .post-msg { color: var(--ink-2); font-weight: 700; }
+.post-reply { margin-top: 11px; padding: 10px 12px 11px; background: var(--note-bg); border-left: 4px solid var(--seal-bg); border-radius: 4px 12px 12px 4px; }
+.post-reply-label { display: block; font-size: 13.5px; font-weight: 800; color: var(--seal-tx); }
+.post-reply p { margin-top: 3px; font-size: 16px; line-height: 1.62; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; }
+
 /* ---------- footer ---------- */
 .site-foot { margin-top: 36px; padding: 22px 18px 0; text-align: center; color: var(--ink-2); font-size: 14px; line-height: 1.7; }
 .foot-brand { font-family: var(--font-display); font-size: 19px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
@@ -397,6 +542,10 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
   .quick-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
   .qbtn { grid-column: span 2; min-height: 68px; padding: 12px 16px; }
   .qbtn-phone { grid-column: span 3; }
+  .qbtn-inquiry { grid-column: span 6; }
+  .inq-card { padding: 22px 24px 24px; }
+  .fld-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .inq-mode { max-width: 460px; }
   .tabs { margin: 0; padding: 2px 0 10px; overflow-x: visible; flex-wrap: wrap; }
   .prod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .prod { grid-template-columns: 118px minmax(0, 1fr); padding: 13px; gap: 15px; }
@@ -418,6 +567,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
   <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M6.2 3.6h2.6l1.4 3.7-1.8 1.4a12.4 12.4 0 0 0 5.9 5.9l1.4-1.8 3.7 1.4v2.6a1.6 1.6 0 0 1-1.7 1.6C10.1 18.6 4.4 12.9 4.6 5.3a1.6 1.6 0 0 1 1.6-1.7Z"/></symbol>
   <symbol id="ic-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
   <symbol id="ic-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.6h.01"/></symbol>
+  <symbol id="ic-chat" viewBox="0 0 24 24"><path d="M4.5 5.5h15a1.5 1.5 0 0 1 1.5 1.5v8.5a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3.5v-3.5H4.5A1.5 1.5 0 0 1 3 15.5V7a1.5 1.5 0 0 1 1.5-1.5Z"/><path d="M7.5 9.5h9"/><path d="M7.5 12.7h5.5"/></symbol>
 </svg>
 
 <div class="page">
@@ -453,10 +603,15 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
   <section class="sec quick" aria-labelledby="quick-title">
     <div class="sec-head">
       <p class="eyebrow">QUICK · 바로가기</p>
-      <h2 id="quick-title">길찾기 · 전화 문의</h2>
+      <h2 id="quick-title">길찾기 · 전화 · Q/A 문의</h2>
       <p class="sec-sub">한 번 눌러 바로 이동하세요</p>
     </div>
     <div class="quick-grid">
+      <a class="qbtn qbtn-inquiry" href="#inquiry">
+        <span class="qbtn-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-chat"></use></svg></span>
+        <span class="qbtn-tx"><strong>Q/A · 주문 문의</strong><small>질문·주문을 남기면 사장님 메일로 바로 알림</small></span>
+        <span class="qbtn-arrow" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-chev"></use></svg></span>
+      </a>
       <a class="qbtn" href="https://map.naver.com/p/directions/-/127.4058638,36.3574769,%EC%98%A4%EC%A0%95%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5,,/-/car" target="_blank" rel="noopener noreferrer">
         <span class="qbtn-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#ic-route"></use></svg></span>
         <span class="qbtn-tx"><strong>네이버지도</strong><small>오정동 시장으로 바로 길찾기</small></span>
@@ -497,6 +652,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
       <a href="#cat-01"><span>01</span> 국물·반찬용</a>
       <a href="#cat-02"><span>02</span> 구이·안주·특선</a>
       <a href="#cat-03"><span>03</span> 대량납품·선물세트</a>
+      <a href="#inquiry"><span>Q</span> Q/A · 주문 문의</a>
     </nav>
 
     <!-- 01 -->
@@ -514,7 +670,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">국물용 멸치 <small>대멸 · 중멸</small></h4>
             <p class="prod-desc">깊고 뽀얗게 우러나는 국물의 기본</p>
-            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="국물용 멸치" aria-label="국물용 멸치 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -522,7 +678,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">볶음용 잔멸치 <small>세멸 · 지리</small></h4>
             <p class="prod-desc">바삭하게 볶아 먹는 고소한 잔멸치</p>
-            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="볶음용 잔멸치" aria-label="볶음용 잔멸치 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -530,7 +686,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">건새우 <small>보리새우 · 홍새우</small></h4>
             <p class="prod-desc">국물·볶음·조림 어디에나 잘 어울려요</p>
-            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="건새우" aria-label="건새우 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -538,7 +694,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">국내산 다시마</h4>
             <p class="prod-desc">깊은 감칠맛을 내는 국내산 다시마</p>
-            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="국내산 다시마" aria-label="국내산 다시마 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -546,7 +702,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">산모·가정용 건미역</h4>
             <p class="prod-desc">미역국 끓일 때마다 간편한 건미역</p>
-            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="산모·가정용 건미역" aria-label="산모·가정용 건미역 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
       </div>
@@ -567,7 +723,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">국내산 건오징어</h4>
             <p class="prod-desc">쫄깃한 식감, 구이·안주로 제격</p>
-            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-rep">대표</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="국내산 건오징어" aria-label="국내산 건오징어 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -575,7 +731,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">황태포·황태채</h4>
             <p class="prod-desc">북어국·황태구이·안주까지 두루</p>
-            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="황태포·황태채" aria-label="황태포·황태채 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -583,7 +739,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">쥐포·먹태</h4>
             <p class="prod-desc">불에 살짝 구워 먹는 국민 안주</p>
-            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="쥐포·먹태" aria-label="쥐포·먹태 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -591,7 +747,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">뱅어포·조미김</h4>
             <p class="prod-desc">아이 간식·도시락 반찬으로 좋아요</p>
-            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-pop">인기</span><span class="price">시세 · 전화문의</span><button type="button" class="prod-ask" data-item="뱅어포·조미김" aria-label="뱅어포·조미김 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
       </div>
@@ -612,7 +768,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">식당·업소용 대량 납품</h4>
             <p class="prod-desc">식당·국밥집·반찬가게에 박스 단위로</p>
-            <div class="prod-foot"><span class="badge badge-biz">업소용</span><span class="price">맞춤 구성 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-biz">업소용</span><span class="price">맞춤 구성 · 전화문의</span><button type="button" class="prod-ask" data-item="식당·업소용 대량 납품" aria-label="식당·업소용 대량 납품 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -620,7 +776,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">명절·감사 건어물 선물세트</h4>
             <p class="prod-desc">보자기·상자에 정갈하게 담아 드려요</p>
-            <div class="prod-foot"><span class="badge badge-gift">선물용</span><span class="price">맞춤 구성 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-gift">선물용</span><span class="price">맞춤 구성 · 전화문의</span><button type="button" class="prod-ask" data-item="명절·감사 건어물 선물세트" aria-label="명절·감사 건어물 선물세트 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
         <article class="prod">
@@ -628,7 +784,7 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
           <div class="prod-body">
             <h4 class="prod-name">제수용 건어물 세트</h4>
             <p class="prod-desc">제수 준비 한 번에, 필요한 품목만 골라서</p>
-            <div class="prod-foot"><span class="badge badge-jesa">제수용</span><span class="price">맞춤 구성 · 전화문의</span></div>
+            <div class="prod-foot"><span class="badge badge-jesa">제수용</span><span class="price">맞춤 구성 · 전화문의</span><button type="button" class="prod-ask" data-item="제수용 건어물 세트" aria-label="제수용 건어물 세트 주문 문의하기">주문 문의</button></div>
           </div>
         </article>
       </div>
@@ -638,6 +794,101 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
       <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-info"></use></svg>
       <span>건어물 가격은 산지 시세와 수량(소포장·박스·업소용)에 따라 달라집니다. 전화 주시면 당일 시세로 안내해 드립니다.</span>
     </p>
+  </section>
+
+  <!-- ========== INQUIRY (Q/A · 주문 문의) ========== -->
+  <section class="sec inquiry" id="inquiry" aria-labelledby="inquiry-title">
+    <div class="sec-head">
+      <p class="eyebrow">Q/A · ORDER · 문의와 주문</p>
+      <h2 id="inquiry-title">Q/A · 주문 문의</h2>
+      <p class="sec-sub">궁금한 점은 Q/A에, 주문은 주문 문의에 남겨 주세요. 사장님이 직접 확인하고 답변드립니다.</p>
+    </div>
+
+    <div class="inq-card">
+      <div class="inq-mode" role="tablist" aria-label="문의 종류 선택">
+        <button type="button" class="inq-mode-btn" id="tabQA" role="tab" aria-selected="true" aria-controls="inqPanel" data-type="QA">Q/A 질문하기</button>
+        <button type="button" class="inq-mode-btn" id="tabOrder" role="tab" aria-selected="false" aria-controls="inqPanel" data-type="ORDER">주문 문의하기</button>
+      </div>
+
+      <div id="inqPanel" role="tabpanel" aria-labelledby="tabQA">
+        <p class="inq-banner" id="inqBanner" hidden>지금은 온라인 문의 접수 연결을 준비하고 있습니다. 급한 문의는 전화 <a href="tel:01020006117">010-2000-6117</a>로 연락 주세요.</p>
+
+        <form class="inq-form" id="inqForm" novalidate>
+          <div class="fld-row">
+            <div class="fld">
+              <label class="fld-label" for="inqName">이름 <em aria-hidden="true">*</em></label>
+              <input id="inqName" name="name" type="text" maxlength="30" required autocomplete="name" placeholder="예: 홍길동">
+            </div>
+            <div class="fld">
+              <label class="fld-label" for="inqPhone">전화번호 <em aria-hidden="true">*</em></label>
+              <input id="inqPhone" name="phone" type="tel" inputmode="tel" maxlength="25" required autocomplete="tel" placeholder="예: 010-1234-5678" aria-describedby="inqPhoneHelp">
+            </div>
+          </div>
+          <p class="fld-help" id="inqPhoneHelp">전화번호는 공개 화면에 절대 표시되지 않으며, 사장님께만 전달됩니다.</p>
+
+          <div class="fld" id="inqItemFld">
+            <label class="fld-label" for="inqItem"><span id="inqItemTitle">희망 품목 / 수량</span> <span class="fld-opt" id="inqItemOpt">(선택)</span></label>
+            <input id="inqItem" name="item" type="text" maxlength="100" placeholder="예: 국물용 멸치 1kg · 건새우 500g">
+          </div>
+
+          <div class="fld">
+            <label class="fld-label" for="inqMessage">문의 / 주문 내용 <em aria-hidden="true">*</em></label>
+            <textarea id="inqMessage" name="message" rows="5" maxlength="1500" required placeholder="궁금한 점을 편하게 적어 주세요."></textarea>
+            <span class="fld-count" id="inqCount" aria-hidden="true">0 / 1500</span>
+          </div>
+
+          <fieldset class="fld">
+            <legend class="fld-label">공개 여부 <em aria-hidden="true">*</em></legend>
+            <div class="vis-opts">
+              <label class="vis-opt" id="visPublicOpt" for="visPublic">
+                <input type="radio" name="visibility" id="visPublic" value="PUBLIC">
+                <span class="vis-tx">
+                  <strong>🔓 공개</strong>
+                  <small>누구나 질문·답변 열람 · 이름은 김*수처럼 가려지고, 전화번호는 비공개</small>
+                </span>
+              </label>
+              <label class="vis-opt" id="visPrivateOpt" for="visPrivate">
+                <input type="radio" name="visibility" id="visPrivate" value="PRIVATE">
+                <span class="vis-tx">
+                  <strong>🔒 비공개</strong>
+                  <small>사장님과 나만 확인 · 목록에는 🔒 비밀글입니다 로만 표시</small>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <label class="consent" for="inqConsent">
+            <input type="checkbox" id="inqConsent" name="consent" required>
+            <span>
+              <strong>개인정보 수집·이용에 동의합니다 <em aria-hidden="true">*</em></strong>
+              <small>수집 항목: 이름 · 전화번호 ｜ 이용 목적: 주문·문의 답변 연락 ｜ 보관: 상담 완료 후 정리</small>
+            </span>
+          </label>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="inqWebsite">웹사이트 (입력하지 마세요)</label>
+            <input id="inqWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button type="submit" class="inq-submit" id="inqSubmit">질문 남기기</button>
+          <p class="inq-note" id="inqNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="inq-board">
+      <div class="board-head">
+        <h3 id="board-title">최근 문의 · 답변</h3>
+        <div class="board-tabs" id="boardTabs" role="group" aria-label="목록 분류" hidden>
+          <button type="button" class="board-tab" data-filter="ALL" aria-pressed="true">전체</button>
+          <button type="button" class="board-tab" data-filter="QA" aria-pressed="false">Q/A</button>
+          <button type="button" class="board-tab" data-filter="ORDER" aria-pressed="false">주문 문의</button>
+        </div>
+      </div>
+      <p class="board-empty" id="inqEmpty">문의가 접수되면 여기에 공개 질문과 답변이 표시됩니다.</p>
+      <ul class="board-list" id="inqList" aria-live="polite"></ul>
+      <div class="board-msg" id="inqBoardMsg" hidden></div>
+    </div>
   </section>
 
   <!-- ========== STORY ========== -->
@@ -834,6 +1085,532 @@ svg.ic { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentC
 
   render();
   setInterval(render, 30000);
+})();
+</script>
+
+<script>
+/* =====================================================================
+   Q/A · 주문 문의 — 접수 폼 + 최근 문의 · 답변 목록
+   · Apps Script 웹앱을 배포한 뒤, 아래 API_URL 한 줄만 채우면 바로 작동합니다.
+   · 전화번호는 화면 어디에도 표시하지 않으며, 서버 응답의 phone 필드도 읽지 않습니다.
+   · 모든 동적 텍스트는 textContent / DOM 노드로만 그립니다. (innerHTML 미사용)
+===================================================================== */
+(function () {
+  'use strict';
+
+  /* ▼▼ Apps Script 웹 앱 배포 후 나오는 URL(.../exec)을 따옴표 안에 붙여넣으세요 ▼▼ */
+  var API_URL = 'https://script.google.com/macros/s/AKfycbyKUDAgqcSYjKPENbZ35KwXczV22S6EklVu9xFSa0ryzNkOIe6XGe-y-z3O0l9volGApg/exec';
+  /* ▲▲ 예: 'https://script.google.com/macros/s/AKfycb.../exec' ▲▲ */
+
+  var LIMITS = { name: 30, phone: 25, item: 100, message: 1500 };
+  var TAB = {
+    QA: {
+      submit: '질문 남기기',
+      itemOpt: '(선택)',
+      visibility: 'PUBLIC',
+      placeholder: '궁금한 점을 편하게 적어 주세요. 예: 국물용 멸치는 어떤 게 국물이 진한가요?'
+    },
+    ORDER: {
+      submit: '주문 문의 남기기',
+      itemOpt: '(주문하실 품목과 수량을 적어 주세요)',
+      visibility: 'PRIVATE',
+      placeholder: '예: 국물용 멸치 2kg, 건새우 500g — 토요일 오전에 받고 싶어요.'
+    }
+  };
+  var EMPTY_TEXT = {
+    ALL: '아직 문의가 없어요. 궁금한 점을 편하게 남겨 주세요.',
+    QA: '아직 Q/A 질문이 없어요. 첫 질문을 남겨 보세요.',
+    ORDER: '아직 주문 문의가 없어요. 필요한 품목을 남겨 주세요.'
+  };
+  var DISCONNECTED_TEXT = '문의가 접수되면 여기에 공개 질문과 답변이 표시됩니다.';
+  var PHONE_FALLBACK = '010-2000-6117';
+
+  var state = { tab: 'QA', filter: 'ALL', items: [], loaded: false, loading: false, submitting: false };
+  var jsonpSeq = 0;
+
+  function el(id) { return document.getElementById(id); }
+  function setText(node, text) { if (node && node.textContent !== text) node.textContent = text; }
+  function trim(s) { return String(s === null || s === undefined ? '' : s).replace(/^\s+|\s+$/g, ''); }
+  function make(tag, className, text) {
+    var n = document.createElement(tag);
+    if (className) n.className = className;
+    if (text !== undefined && text !== null) n.textContent = String(text);
+    return n;
+  }
+
+  function endpoint() {
+    return typeof API_URL === 'string' ? trim(API_URL) : '';
+  }
+  function connected() {
+    return /^https:\/\/\S+$/i.test(endpoint());
+  }
+  function withQuery(url, query) {
+    return url + (url.indexOf('?') >= 0 ? '&' : '?') + query;
+  }
+
+  /* ---------------- 탭 / 공개여부 ---------------- */
+  function applyTab(type) {
+    if (type !== 'QA' && type !== 'ORDER') type = 'QA';
+    state.tab = type;
+    var cfg = TAB[type];
+    var tabs = document.querySelectorAll('.inq-mode-btn');
+    for (var i = 0; i < tabs.length; i++) {
+      var on = tabs[i].getAttribute('data-type') === type;
+      tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+      tabs[i].tabIndex = on ? 0 : -1;
+    }
+    var panel = el('inqPanel');
+    if (panel) panel.setAttribute('aria-labelledby', type === 'ORDER' ? 'tabOrder' : 'tabQA');
+    setText(el('inqSubmit'), cfg.submit);
+    setText(el('inqItemOpt'), cfg.itemOpt);
+    var itemFld = el('inqItemFld');
+    if (itemFld) itemFld.classList.toggle('is-emph', type === 'ORDER');
+    var msg = el('inqMessage');
+    if (msg) msg.setAttribute('placeholder', cfg.placeholder);
+    applyVisibility(cfg.visibility);
+    clearNote();
+  }
+
+  function applyVisibility(v) {
+    var pub = el('visPublic');
+    var priv = el('visPrivate');
+    if (pub) pub.checked = (v === 'PUBLIC');
+    if (priv) priv.checked = (v === 'PRIVATE');
+    markVisibility();
+  }
+
+  function markVisibility() {
+    var pub = el('visPublic');
+    var priv = el('visPrivate');
+    var pubOpt = el('visPublicOpt');
+    var privOpt = el('visPrivateOpt');
+    if (pubOpt) pubOpt.classList.toggle('is-on', !!(pub && pub.checked));
+    if (privOpt) privOpt.classList.toggle('is-on', !!(priv && priv.checked));
+  }
+
+  /* ---------------- 안내 문구 ---------------- */
+  function clearNote() {
+    var n = el('inqNote');
+    if (n) { n.textContent = ''; n.className = 'inq-note'; }
+  }
+  function showNote(text, kind) {
+    var n = el('inqNote');
+    if (!n) return;
+    n.textContent = text || '';
+    n.className = 'inq-note' + (kind === 'ok' ? ' is-ok' : (kind === 'err' ? ' is-err' : ''));
+  }
+  function clearInvalid() {
+    var nodes = document.querySelectorAll('#inqForm [aria-invalid]');
+    for (var i = 0; i < nodes.length; i++) nodes[i].removeAttribute('aria-invalid');
+  }
+  function markInvalid(fieldId) {
+    var node = el(fieldId);
+    if (!node) return;
+    node.setAttribute('aria-invalid', 'true');
+    if (node.focus) { try { node.focus(); } catch (e) {} }
+  }
+  function updateCount() {
+    var msg = el('inqMessage');
+    var c = el('inqCount');
+    if (msg && c) c.textContent = msg.value.length + ' / ' + LIMITS.message;
+  }
+
+  /* ---------------- 입력 수집 / 검증 ---------------- */
+  function collect() {
+    var pub = el('visPublic');
+    var priv = el('visPrivate');
+    var vis = '';
+    if (pub && pub.checked) vis = 'PUBLIC';
+    else if (priv && priv.checked) vis = 'PRIVATE';
+    return {
+      type: state.tab,
+      visibility: vis,
+      name: trim(el('inqName') ? el('inqName').value : ''),
+      phone: trim(el('inqPhone') ? el('inqPhone').value : ''),
+      item: trim(el('inqItem') ? el('inqItem').value : ''),
+      message: trim(el('inqMessage') ? el('inqMessage').value : ''),
+      consent: !!(el('inqConsent') && el('inqConsent').checked),
+      website: el('inqWebsite') ? el('inqWebsite').value : ''
+    };
+  }
+
+  function isValidPhone(phone) {
+    if (!/^[0-9+\-\s().]+$/.test(phone)) return false;
+    var digits = phone.replace(/\D/g, '');
+    return digits.length >= 9 && digits.length <= 13;
+  }
+
+  function validate(d) {
+    if (!d.name) return { field: 'inqName', message: '이름을 입력해 주세요.' };
+    if (d.name.length > LIMITS.name) return { field: 'inqName', message: '이름은 30자 이하로 입력해 주세요.' };
+    if (!d.phone) return { field: 'inqPhone', message: '전화번호를 입력해 주세요.' };
+    if (d.phone.length > LIMITS.phone) return { field: 'inqPhone', message: '전화번호는 25자 이하로 입력해 주세요.' };
+    if (!isValidPhone(d.phone)) return { field: 'inqPhone', message: '전화번호 형식을 확인해 주세요. (예: 010-1234-5678)' };
+    if (d.item.length > LIMITS.item) return { field: 'inqItem', message: '희망 품목/수량은 100자 이하로 입력해 주세요.' };
+    if (!d.message) return { field: 'inqMessage', message: '문의 내용을 입력해 주세요.' };
+    if (d.message.length > LIMITS.message) return { field: 'inqMessage', message: '문의 내용은 1500자 이하로 입력해 주세요.' };
+    if (!d.visibility) return { field: 'visPublic', message: '공개 여부를 선택해 주세요.' };
+    if (!d.consent) return { field: 'inqConsent', message: '개인정보 수집·이용에 동의해 주세요.' };
+    return null;
+  }
+
+  function resetForm() {
+    var form = el('inqForm');
+    if (form && form.reset) form.reset();
+    if (el('inqWebsite')) el('inqWebsite').value = '';
+    clearInvalid();
+    updateCount();
+    applyTab(state.tab);
+    markVisibility();
+  }
+
+  /* ---------------- 서버 통신 ---------------- */
+  function postInquiry(payload) {
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = null;
+    if (ctrl) timer = setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, 20000);
+    var opts = {
+      method: 'POST',
+      redirect: 'follow',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    };
+    if (ctrl) opts.signal = ctrl.signal;
+    return fetch(endpoint(), opts).then(function (res) {
+      return res.text();
+    }).then(function (text) {
+      if (timer) clearTimeout(timer);
+      try { return JSON.parse(text); } catch (e) { return { ok: false, message: '서버 응답을 이해하지 못했습니다. 잠시 후 다시 시도해 주세요.' }; }
+    }, function (err) {
+      if (timer) clearTimeout(timer);
+      throw err;
+    });
+  }
+
+  function fetchJson(url) {
+    if (typeof fetch !== 'function') return Promise.reject(new Error('fetch unavailable'));
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = null;
+    if (ctrl) timer = setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, 15000);
+    var opts = { method: 'GET', redirect: 'follow' };
+    if (ctrl) opts.signal = ctrl.signal;
+    return fetch(url, opts).then(function (res) {
+      return res.text();
+    }).then(function (text) {
+      if (timer) clearTimeout(timer);
+      return JSON.parse(text);
+    }, function (err) {
+      if (timer) clearTimeout(timer);
+      throw err;
+    });
+  }
+
+  /* fetch 가 막힐 때(사내망·인앱브라우저 등)를 위한 JSONP 대체 경로 */
+  function fetchJsonp(baseUrl) {
+    return new Promise(function (resolve, reject) {
+      if (typeof document === 'undefined' || !document.createElement) { reject(new Error('jsonp unavailable')); return; }
+      var cbName = '__hanbat38List' + (++jsonpSeq) + '_' + new Date().getTime();
+      var script = document.createElement('script');
+      var done = false;
+      var timer = setTimeout(function () { finish(new Error('jsonp timeout')); }, 8000);
+      function cleanup() {
+        try { delete window[cbName]; } catch (e) { window[cbName] = undefined; }
+        if (script.parentNode) script.parentNode.removeChild(script);
+      }
+      function finish(err, data) {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        cleanup();
+        if (err) reject(err); else resolve(data);
+      }
+      window[cbName] = function (data) { finish(null, data); };
+      script.onerror = function () { finish(new Error('jsonp error')); };
+      script.async = true;
+      script.src = withQuery(baseUrl, 'callback=' + encodeURIComponent(cbName));
+      (document.head || document.body || document.documentElement).appendChild(script);
+    });
+  }
+
+  /* ---------------- 목록 표시 ---------------- */
+  function showBoardMsg(text, isError) {
+    var m = el('inqBoardMsg');
+    if (!m) return;
+    while (m.firstChild) m.removeChild(m.firstChild);
+    m.hidden = false;
+    m.className = 'board-msg' + (isError ? ' is-err' : '');
+    m.appendChild(document.createTextNode(String(text)));
+    if (el('inqEmpty')) el('inqEmpty').hidden = true;
+    if (el('inqList')) el('inqList').hidden = true;
+  }
+  function hideBoardMsg() {
+    var m = el('inqBoardMsg');
+    if (!m) return;
+    m.hidden = true;
+    while (m.firstChild) m.removeChild(m.firstChild);
+  }
+  function showBoardError() {
+    showBoardMsg('문의 목록을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.', true);
+    var m = el('inqBoardMsg');
+    if (!m) return;
+    var btn = make('button', 'board-retry', '다시 불러오기');
+    btn.type = 'button';
+    btn.addEventListener('click', function () { loadList(); });
+    m.appendChild(document.createElement('br'));
+    m.appendChild(btn);
+  }
+
+  function loadList() {
+    if (!connected()) {
+      state.items = []; state.loaded = false; state.loading = false;
+      hideBoardMsg();
+      renderBoard();
+      return;
+    }
+    state.loading = true;
+    showBoardMsg('문의 목록을 불러오는 중…', false);
+    var url = withQuery(endpoint(), 'action=list');
+    fetchJson(url).then(function (data) {
+      if (!data || data.ok !== true || !Array.isArray(data.items)) throw new Error('bad list response');
+      return data;
+    }).catch(function () {
+      return fetchJsonp(url);   // fetch 실패 시 JSONP 로 한 번 더 시도
+    }).then(function (data) {
+      if (!data || data.ok !== true || !Array.isArray(data.items)) throw new Error('bad list response');
+      state.loading = false;
+      state.loaded = true;
+      state.items = data.items;
+      hideBoardMsg();
+      renderBoard();
+    }).catch(function () {
+      state.loading = false;
+      state.loaded = false;
+      state.items = [];
+      showBoardError();
+    });
+  }
+
+  /* 서버 응답 항목 중 화면에 쓸 수 있는 값만 꺼낸다. (phone 등 다른 필드는 아예 읽지 않음) */
+  function normalizeItem(raw) {
+    if (!raw || typeof raw !== 'object') return null;
+    var isPriv = raw.isPrivate === true || raw.visibility !== 'PUBLIC';
+    var type = raw.type === 'ORDER' ? 'ORDER' : 'QA';
+    function str(v) { return (v === null || v === undefined) ? '' : String(v); }
+    var reply = isPriv ? '' : str(raw.reply);
+    return {
+      type: type,
+      isPrivate: isPriv,
+      maskedName: isPriv ? '' : str(raw.maskedName),
+      item: isPriv ? '' : str(raw.item),
+      message: isPriv ? '비공개 문의입니다.' : str(raw.message),
+      reply: reply,
+      hasReply: isPriv ? (raw.hasReply === true) : (raw.hasReply === true || reply.length > 0),
+      createdAt: str(raw.createdAt),
+      status: str(raw.status)
+    };
+  }
+
+  function formatDate(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/.exec(s);
+    if (!m) return s;
+    return m[1] + '.' + m[2] + '.' + m[3] + ' ' + m[4] + ':' + m[5];
+  }
+
+  function buildPost(it) {
+    var li = make('li', 'post' + (it.isPrivate ? ' post-private' : ''));
+    var top = make('div', 'post-top');
+    top.appendChild(make('span', 'post-kind ' + (it.type === 'ORDER' ? 'post-kind-order' : 'post-kind-qa'), it.type === 'ORDER' ? '주문 문의' : 'Q/A'));
+    if (it.isPrivate) {
+      top.appendChild(make('span', 'post-chip post-chip-lock', '🔒 비밀글입니다'));
+    } else if (it.maskedName) {
+      top.appendChild(make('span', 'post-name', it.maskedName));
+    }
+    top.appendChild(make('span', 'post-chip ' + (it.hasReply ? 'post-chip-done' : 'post-chip-wait'), it.hasReply ? '답변 완료' : '답변 대기'));
+    top.appendChild(make('span', 'post-date', formatDate(it.createdAt)));
+    li.appendChild(top);
+
+    if (!it.isPrivate && it.item) li.appendChild(make('p', 'post-item', '희망 품목 · ' + it.item));
+    li.appendChild(make('p', 'post-msg', it.isPrivate ? '비공개 문의입니다.' : it.message));
+
+    if (!it.isPrivate && it.reply) {
+      var replyBox = make('div', 'post-reply');
+      replyBox.appendChild(make('span', 'post-reply-label', '사장님 답변'));
+      replyBox.appendChild(make('p', '', it.reply));
+      li.appendChild(replyBox);
+    }
+    return li;
+  }
+
+  function renderBoard() {
+    var list = el('inqList');
+    var empty = el('inqEmpty');
+    if (!list || !empty) return;
+    while (list.firstChild) list.removeChild(list.firstChild);
+    if (!connected()) {
+      list.hidden = true;
+      empty.hidden = false;
+      empty.textContent = DISCONNECTED_TEXT;
+      return;
+    }
+    if (state.loading) return;
+    list.hidden = false;
+    empty.hidden = true;
+    var items = [];
+    for (var i = 0; i < state.items.length; i++) {
+      var it = normalizeItem(state.items[i]);
+      if (!it) continue;
+      if (state.filter !== 'ALL' && it.type !== state.filter) continue;
+      items.push(it);
+    }
+    if (!items.length) {
+      list.hidden = true;
+      empty.hidden = false;
+      empty.textContent = EMPTY_TEXT[state.filter] || EMPTY_TEXT.ALL;
+      return;
+    }
+    for (var j = 0; j < items.length; j++) list.appendChild(buildPost(items[j]));
+  }
+
+  function applyFilter(f) {
+    if (f !== 'ALL' && f !== 'QA' && f !== 'ORDER') f = 'ALL';
+    state.filter = f;
+    var tabs = document.querySelectorAll('.board-tab');
+    for (var i = 0; i < tabs.length; i++) {
+      tabs[i].setAttribute('aria-pressed', tabs[i].getAttribute('data-filter') === f ? 'true' : 'false');
+    }
+    if (!connected() || (state.loaded && !state.loading)) renderBoard();
+  }
+
+  /* ---------------- 품목 카드 → 주문 문의 자동 채우기 ---------------- */
+  function addProductToOrder(name) {
+    name = trim(name);
+    if (!name) return;
+    applyTab('ORDER');
+    var input = el('inqItem');
+    if (input) {
+      var cur = trim(input.value);
+      if (!cur) {
+        input.value = name;
+      } else {
+        var parts = cur.split(',');
+        var exists = false;
+        for (var i = 0; i < parts.length; i++) if (trim(parts[i]) === name) exists = true;
+        if (!exists) input.value = cur + ', ' + name;
+      }
+    }
+    var target = el('inquiry');
+    if (target && target.scrollIntoView) {
+      var reduce = false;
+      try { reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) {}
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    }
+    showNote('「' + name + '」을(를) 희망 품목에 담았어요. 수량을 함께 적어 주세요.', 'ok');
+  }
+
+  function wireProductButtons() {
+    var btns = document.querySelectorAll('.prod-ask');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function () {
+        addProductToOrder(this.getAttribute('data-item') || '');
+      });
+    }
+  }
+
+  /* ---------------- 제출 ---------------- */
+  function onSubmit(ev) {
+    if (ev && ev.preventDefault) ev.preventDefault();
+    if (state.submitting) return;
+    clearInvalid();
+    var d = collect();
+    var problem = validate(d);
+    if (problem) {
+      showNote(problem.message, 'err');
+      markInvalid(problem.field);
+      return;
+    }
+    if (!connected()) {
+      showNote('지금은 온라인 접수 연결을 준비 중입니다. 급한 문의는 전화 ' + PHONE_FALLBACK + '로 연락 주세요.', 'err');
+      return;
+    }
+
+    state.submitting = true;
+    var btn = el('inqSubmit');
+    if (btn) { btn.disabled = true; btn.textContent = '보내는 중…'; }
+
+    var payload = {
+      type: d.type,
+      visibility: d.visibility,
+      name: d.name,
+      phone: d.phone,
+      item: d.item,
+      message: d.message,
+      consent: true,
+      website: d.website
+    };
+
+    postInquiry(payload).then(function (res) {
+      if (res && res.ok) {
+        var priv = d.visibility === 'PRIVATE';
+        var msg = '문의가 접수되었습니다. 사장님이 확인 후 답변드려요.';
+        msg += priv ? ' 비공개 문의라 목록에는 🔒 비밀글입니다 로만 표시됩니다.' : ' 공개 문의는 아래 목록에 표시됩니다.';
+        resetForm();
+        showNote(msg, 'ok');
+        loadList();
+      } else {
+        showNote((res && res.message) ? res.message : '접수하지 못했습니다. 잠시 후 다시 시도하거나 전화 ' + PHONE_FALLBACK + '로 문의해 주세요.', 'err');
+      }
+    }).catch(function () {
+      showNote('접속에 실패했습니다. 잠시 후 다시 시도하거나 전화 ' + PHONE_FALLBACK + '로 문의해 주세요.', 'err');
+    }).then(function () {
+      state.submitting = false;
+      if (btn) btn.disabled = false;
+      setText(btn, TAB[state.tab].submit);
+    });
+  }
+
+  /* ---------------- 초기화 ---------------- */
+  function init() {
+    var tabs = document.querySelectorAll('.inq-mode-btn');
+    for (var i = 0; i < tabs.length; i++) {
+      tabs[i].addEventListener('click', function () { applyTab(this.getAttribute('data-type')); });
+    }
+    var radios = document.querySelectorAll('input[name="visibility"]');
+    for (var r = 0; r < radios.length; r++) radios[r].addEventListener('change', markVisibility);
+
+    var filters = document.querySelectorAll('.board-tab');
+    for (var f = 0; f < filters.length; f++) {
+      filters[f].addEventListener('click', function () { applyFilter(this.getAttribute('data-filter')); });
+    }
+    var form = el('inqForm');
+    if (form) {
+      form.addEventListener('submit', onSubmit);
+      form.addEventListener('input', function (ev) {
+        if (ev && ev.target && ev.target.removeAttribute) ev.target.removeAttribute('aria-invalid');
+      });
+    }
+    var msg = el('inqMessage');
+    if (msg) msg.addEventListener('input', updateCount);
+    wireProductButtons();
+
+    if (connected()) {
+      if (el('inqBanner')) el('inqBanner').hidden = true;
+      if (el('boardTabs')) el('boardTabs').hidden = false;
+      applyTab('QA');
+      loadList();
+    } else {
+      if (el('inqBanner')) el('inqBanner').hidden = false;
+      if (el('boardTabs')) el('boardTabs').hidden = true;
+      applyTab('QA');
+      renderBoard();
+    }
+    updateCount();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
 </script>
 </body>
