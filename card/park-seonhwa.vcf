@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:박;선화;;;
+FN:박선화 (한밭건해산물 38번)
+ORG:한밭건해산물(주) 중도매인 38번
+TEL;TYPE=CELL,VOICE:010-2000-6117
+TEL;TYPE=WORK,VOICE:042-623-9234
+ADR;TYPE=WORK:;;한밭대로 987 오정농수산물도매시장 
+ 건어물동 1층;대덕구;대전광역시;;KR
+URL:https://suya09090.github.io/hanbat-38/
+NOTE:대전 오정농수산물도매시장 건어물동 1층 중도매인 
+ 38번 (월~토 04:30~18:00, 매주 일요일 휴무)
+END:VCARD
