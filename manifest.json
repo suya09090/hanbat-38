@@ -1,0 +1,17 @@
+{
+  "name": "한밭건해산물 중도매인 38번",
+  "short_name": "한밭38",
+  "description": "대전 오정동 농수산물시장 건어물·해산물 중도매인 38번",
+  "start_url": "/hanbat-38/",
+  "scope": "/hanbat-38/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4EBD9",
+  "theme_color": "#1F2C27",
+  "lang": "ko",
+  "icons": [
+    { "src": "/hanbat-38/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/hanbat-38/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/hanbat-38/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
